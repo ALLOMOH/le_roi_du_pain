@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#120c08">
+  <meta name="description" content="Le roi du pain, boulangerie patisserie ivoirienne premium a Abidjan. Pain artisanal, viennoiseries, glacier, cafe, livraison, drive et service 24h/24.">
+  <meta name="keywords" content="Le roi du pain, boulangerie Abidjan, patisserie Abidjan, pain artisanal, croissants, cafe, glacier, livraison">
+  <meta name="author" content="Le roi du pain">
+  <meta property="og:title" content="Le roi du pain | Boulangerie patisserie premium a Abidjan">
+  <meta property="og:description" content="Le gout authentique du pain artisanal, 24h/24 a Abidjan.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=85">
+  <meta property="og:locale" content="fr_CI">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23120c08'/%3E%3Cpath d='M15 38c3-14 13-23 27-18 8 3 11 12 5 19-7 8-24 9-32-1Z' fill='%23c8a15f'/%3E%3Cpath d='M22 35c4-8 10-12 20-11' stroke='%23fff6e8' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>Le roi du pain | Boulangerie patisserie premium a Abidjan</title>
+</head>
+<body>
+  <div class="loader" data-loader aria-live="polite" aria-label="Chargement du site">
+    <div class="loader__mark" aria-hidden="true"></div>
+    <p>Le roi du pain</p>
+  </div>
+
+  <div class="cursor" data-cursor aria-hidden="true"></div>
+  <div class="progress" data-progress aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#accueil" aria-label="Retour a l'accueil">
+      <span class="brand__seal" aria-hidden="true">
+        <svg viewBox="0 0 64 64" role="img">
+          <path class="logo-crown" d="M17 24l7-9 8 10 8-10 7 9-3 14H20l-3-14Z"/>
+          <path class="logo-bread" d="M14 42c4-11 15-16 29-11 8 3 10 12 2 16-10 6-25 3-31-5Z"/>
+          <path class="logo-score" d="M24 39c4-4 9-6 17-5"/>
+        </svg>
+      </span>
+      <span>Le roi du pain</span>
+    </a>
+    <button class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="navigation">Menu</button>
+    <nav class="nav" id="navigation" data-nav aria-label="Navigation principale">
+      <a href="#apropos">Univers</a>
+      <a href="#specialites">Specialites</a>
+      <a href="#services">Services</a>
+      <a href="#avis">Avis</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil" aria-label="Accueil">
+      <div class="hero__media" data-parallax data-speed="-18">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=2200&q=85" alt="Pains artisanaux chauds sortant du four" fetchpriority="high">
+      </div>
+      <div class="hero__grain" aria-hidden="true"></div>
+      <div class="hero__content">
+        <div class="hero__copy">
+          <div class="hero__logo reveal-up" aria-label="Logo Le roi du pain">
+            <span class="brand__seal brand__seal--hero" aria-hidden="true">
+              <svg viewBox="0 0 64 64" role="img">
+                <path class="logo-crown" d="M17 24l7-9 8 10 8-10 7 9-3 14H20l-3-14Z"/>
+                <path class="logo-bread" d="M14 42c4-11 15-16 29-11 8 3 10 12 2 16-10 6-25 3-31-5Z"/>
+                <path class="logo-score" d="M24 39c4-4 9-6 17-5"/>
+              </svg>
+            </span>
+            <span>
+              <strong>Le roi du pain</strong>
+              <small>Abidjan - ouvert 24h/24</small>
+            </span>
+          </div>
+          <p class="eyebrow split-words">Boulangerie ivoirienne premium a Abidjan</p>
+          <h1 class="hero__title split-words">Le gout authentique du pain artisanal</h1>
+          <p class="hero__subtitle reveal-up">Boulangerie &bull; Patisserie &bull; Glacier &bull; Cafe</p>
+          <div class="hero__actions reveal-up">
+            <a class="btn btn--primary magnetic" href="tel:+2250768707007">Commander</a>
+            <a class="btn btn--ghost magnetic" href="#specialites">Voir nos specialites</a>
+          </div>
+          <div class="hero__proof reveal-up" aria-label="Points forts">
+            <span>+141 avis</span>
+            <span>Pain chaud</span>
+            <span>Drive & livraison</span>
+          </div>
+        </div>
+        <div class="hero__showcase reveal-up" aria-hidden="true">
+          <figure class="hero-card hero-card--main">
+            <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=760&q=82" alt="">
+            <figcaption>Viennoiseries du matin</figcaption>
+          </figure>
+          <figure class="hero-card hero-card--small">
+            <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=520&q=82" alt="">
+            <figcaption>Baguettes artisanales</figcaption>
+          </figure>
+        </div>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">
+        <span></span>
+        <small>Scroll</small>
+      </div>
+    </section>
+
+    <section class="section about" id="apropos">
+      <div class="container about__grid">
+        <div class="masked-image" data-image-mask>
+          <img src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=1200&q=85" alt="Boulanger qui travaille une pate artisanale" loading="lazy">
+        </div>
+        <div class="about__copy">
+          <p class="eyebrow reveal-up">Notre univers</p>
+          <h2 class="section-title reveal-text">Un savoir-faire artisanal, chaleureux et toujours vivant.</h2>
+          <p class="lead reveal-up">A Rue du Pont de Sans-Fil, Le roi du pain rassemble l'odeur du fournil, l'elegance d'une patisserie moderne et la convivialite d'un cafe ivoirien ouvert a toute heure.</p>
+          <p class="reveal-up">Chaque jour, les pains sont faconnes avec patience, les viennoiseries dorent lentement et les desserts sont penses pour les pauses gourmandes, les celebrations et les petits dejeuners d'Abidjan.</p>
+          <div class="decor-ring" data-rotate aria-hidden="true"></div>
+        </div>
+      </div>
+      <div class="container stats" aria-label="Chiffres cles">
+        <article class="stat reveal-up">
+          <strong><span data-count="141">0</span>+</strong>
+          <span>avis Google</span>
+        </article>
+        <article class="stat reveal-up">
+          <strong>24h/24</strong>
+          <span>ouvert tous les jours</span>
+        </article>
+        <article class="stat reveal-up">
+          <strong>Oui</strong>
+          <span>livraison disponible</span>
+        </article>
+        <article class="stat reveal-up">
+          <strong>Drive</strong>
+          <span>service rapide</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section specialties" id="specialites">
+      <div class="container section-head">
+        <p class="eyebrow reveal-up">Signatures gourmandes</p>
+        <h2 class="section-title reveal-text">Les specialites qui donnent envie avant meme la premiere bouchee.</h2>
+      </div>
+      <div class="specialty-track" data-horizontal>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=900&q=85" alt="Croissants dores" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Croissants</h3>
+          <p>Feuilletage leger, beurre fin et couleur doree.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1623334044303-241021148842?auto=format&fit=crop&w=900&q=85" alt="Pain au chocolat" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Pain au chocolat</h3>
+          <p>Coeur chocolat, pate croustillante et parfum de four chaud.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1549931319-a545dcf3bc73?auto=format&fit=crop&w=900&q=85" alt="Baguettes artisanales" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Baguettes artisanales</h3>
+          <p>Croute fine, mie souple, cuisson precise toute la journee.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=900&q=85" alt="Gateau patissier" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Gateaux</h3>
+          <p>Creations elegantes pour anniversaires et douceurs de table.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=900&q=85" alt="Glaces artisanales" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Glaces</h3>
+          <p>Fraicheur, texture soyeuse et parfums gourmands.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=85" alt="Cafe chaud" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Cafe</h3>
+          <p>Espresso, cappuccino et pauses chaudes dans une ambiance calme.</p>
+        </article>
+        <article class="specialty-card" data-tilt>
+          <img src="https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?auto=format&fit=crop&w=900&q=85" alt="Petit dejeuner gourmand" loading="lazy">
+          <span>Best Seller</span>
+          <h3>Petit dejeuner</h3>
+          <p>Viennoiseries, pain frais, cafe et formules matinales.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="freshness" aria-label="Fraicheur du jour">
+      <div class="steam" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+      <div class="container freshness__inner">
+        <p class="eyebrow reveal-up">Fraicheur du jour</p>
+        <h2 class="freshness__number"><span data-count="24">0</span>h</h2>
+        <p class="reveal-text">Des fournils actifs jour et nuit, pour retrouver le pain chaud quand Abidjan se reveille, travaille ou rentre tard.</p>
+      </div>
+    </section>
+
+    <section class="section services" id="services">
+      <div class="container section-head">
+        <p class="eyebrow reveal-up">Confort client</p>
+        <h2 class="section-title reveal-text">Tout est pense pour commander, passer et savourer simplement.</h2>
+      </div>
+      <div class="container services__grid">
+        <article class="service-card reveal-up"><span>01</span><h3>Livraison</h3><p>Commande livree selon la zone a Abidjan.</p></article>
+        <article class="service-card reveal-up"><span>02</span><h3>Service drive</h3><p>Recuperez vite, sans perdre votre rythme.</p></article>
+        <article class="service-card reveal-up"><span>03</span><h3>Retrait en magasin</h3><p>Commandez puis passez au comptoir.</p></article>
+        <article class="service-card reveal-up"><span>04</span><h3>Vente a emporter</h3><p>Pains, desserts, cafe et formules rapides.</p></article>
+        <article class="service-card reveal-up"><span>05</span><h3>Repas sur place</h3><p>Une pause confortable dans une ambiance conviviale.</p></article>
+        <article class="service-card reveal-up"><span>06</span><h3>Petit dejeuner</h3><p>Formules gourmandes pour bien demarrer.</p></article>
+        <article class="service-card reveal-up"><span>07</span><h3>Wi-Fi</h3><p>Restez connecte pendant votre pause.</p></article>
+        <article class="service-card reveal-up"><span>08</span><h3>Parking gratuit</h3><p>Stationnement pratique pour vos passages.</p></article>
+        <article class="service-card service-card--wide reveal-up"><span>Accessibilite</span><h3>Accueil inclusif</h3><p>Entree accessible fauteuil roulant, parking accessible et toilettes accessibles.</p></article>
+      </div>
+    </section>
+
+    <section class="reviews" id="avis" aria-label="Avis clients">
+      <div class="reviews__bg" data-parallax data-speed="10"></div>
+      <div class="container reviews__inner">
+        <p class="eyebrow reveal-up">Avis clients</p>
+        <h2 class="section-title reveal-text">Des mots simples, un gout qui reste.</h2>
+        <div class="review-slider" data-slider>
+          <article class="review active">
+            <p>&ldquo;Les croissants et pains au chocolat sont excellents.&rdquo;</p>
+            <span>- Client Google</span>
+          </article>
+          <article class="review">
+            <p>&ldquo;Superbe boulangerie avec une tres bonne ambiance.&rdquo;</p>
+            <span>- Client Google</span>
+          </article>
+          <article class="review">
+            <p>&ldquo;Le pain est vraiment delicieux.&rdquo;</p>
+            <span>- Client Google</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gallery" id="galerie">
+      <div class="container section-head">
+        <p class="eyebrow reveal-up">Galerie immersive</p>
+        <h2 class="section-title reveal-text">Pains, viennoiseries, cafe et desserts dans une composition gourmande.</h2>
+      </div>
+      <div class="container masonry" data-gallery>
+        <button class="gallery-item reveal-up" type="button" data-full="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=800&q=80" alt="Pains artisanaux" loading="lazy"></button>
+        <button class="gallery-item gallery-item--tall reveal-up" type="button" data-full="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80" alt="Viennoiseries dorees" loading="lazy"></button>
+        <button class="gallery-item reveal-up" type="button" data-full="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1517433670267-08bbd4be890f?auto=format&fit=crop&w=800&q=80" alt="Interieur de boulangerie" loading="lazy"></button>
+        <button class="gallery-item gallery-item--wide reveal-up" type="button" data-full="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=900&q=80" alt="Cafe servi chaud" loading="lazy"></button>
+        <button class="gallery-item reveal-up" type="button" data-full="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=80" alt="Dessert patissier" loading="lazy"></button>
+        <button class="gallery-item gallery-item--tall reveal-up" type="button" data-full="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1600&q=90"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=80" alt="Gateau premium" loading="lazy"></button>
+      </div>
+    </section>
+
+    <section class="section location" id="contact">
+      <div class="container location__grid">
+        <div class="location__copy">
+          <p class="eyebrow reveal-up">Nous trouver</p>
+          <h2 class="section-title reveal-text">Le roi du pain vous accueille a Abidjan, 24h/24.</h2>
+          <div class="info-card reveal-up">
+            <span>Adresse</span>
+            <strong>Rue du Pont de Sans-Fil, Abidjan</strong>
+          </div>
+          <div class="info-card reveal-up">
+            <span>Telephone</span>
+            <a href="tel:+2250768707007">07 68 70 7007</a>
+          </div>
+          <div class="info-card reveal-up">
+            <span>Horaires</span>
+            <strong>Ouvert 24h/24</strong>
+          </div>
+        </div>
+        <div class="map-wrap reveal-up">
+          <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d127120.41305219919!2d-4.038207987423085!3d5.338375860972627!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0xfc1edf569f3ac05%3A0xf4d9cfe1d09fd3dd!2sLe%20roi%20du%20pain!5e0!3m2!1sfr!2sci!4v1778712428325!5m2!1sfr!2sci"
+          width="600"
+          height="450"
+          style="border:0;"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Carte Google Maps Le roi du pain"></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div>
+        <a class="brand brand--footer" href="#accueil">
+          <span class="brand__seal" aria-hidden="true">
+            <svg viewBox="0 0 64 64" role="img">
+              <path class="logo-crown" d="M17 24l7-9 8 10 8-10 7 9-3 14H20l-3-14Z"/>
+              <path class="logo-bread" d="M14 42c4-11 15-16 29-11 8 3 10 12 2 16-10 6-25 3-31-5Z"/>
+              <path class="logo-score" d="M24 39c4-4 9-6 17-5"/>
+            </svg>
+          </span>
+          <span>Le roi du pain</span>
+        </a>
+        <p>Boulangerie &bull; Patisserie &bull; Glacier &bull; Cafe a Abidjan.</p>
+      </div>
+      <nav aria-label="Liens rapides">
+        <a href="#apropos">Univers</a>
+        <a href="#specialites">Specialites</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Localisation</a>
+      </nav>
+      <div>
+        <p>Ouvert 24h/24</p>
+        <div class="socials" aria-label="Reseaux sociaux">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="tel:+2250768707007" aria-label="Telephone">TEL</a>
+        </div>
+      </div>
+    </div>
+    <p class="copyright">&copy; 2026 Le roi du pain. Tous droits reserves.</p>
+  </footer>
+
+  <div class="lightbox" data-lightbox aria-hidden="true">
+    <button type="button" data-lightbox-close aria-label="Fermer la galerie">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
